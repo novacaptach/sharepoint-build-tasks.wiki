@@ -1,5 +1,6 @@
 Welcome to the sharepoint-build-tasks wiki!
 
 # Building SharePoint Add-Ins
-* [[Build specific SharePoint Add-Ins for different Platforms]]
-* [[Build generic SharePoint Add-Ins and release for different Platforms]]
+There are two different ways how you can approach building SharePoint Add-Ins using Visual Studio Team Services:
+* [[Build specific SharePoint Add-In for different environments]]
+* [[Build generic SharePoint Add-In and release to different environments]]
