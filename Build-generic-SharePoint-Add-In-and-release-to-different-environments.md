@@ -10,11 +10,11 @@ Using this approach different environments are considered at deployment time.
 
 ## Setup
 ### Build definition
-* Use SharePoint Add-In Versioning Task to set version of the SharePoint Add-In.
-* Build SharePoint Add-In using the `/p:IsPackaging=True` MSBuild argument.
+* Use the [SharePoint Add-In Versioning Task](https://github.com/iozag/sharepoint-build-tasks/blob/master/Tasks/SharePointAddInVersioning) to set the version of the SharePoint Add-In.
+* Build SharePoint Add-In using the [SharePoint Build Task](https://github.com/iozag/sharepoint-build-tasks/blob/master/Tasks/SharePointAddInBuild).
 * For later being able to deploy different configurations (Debug, Release) each configuration should be build.
 * Publish Add-In file and WebDeploy for each configuration as artifact.
 
 ### Release definition
-* Use SharePoint Add-In Patching Task to set URL and Client ID of the environment.
+* Use [SharePoint Add-In Patching Task](https://github.com/iozag/sharepoint-build-tasks/blob/master/Tasks/SharePointAddInPatching) to set URL and Client ID of the environment.
 * Use deployment tasks to deploy.
