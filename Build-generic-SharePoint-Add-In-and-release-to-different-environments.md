@@ -2,7 +2,7 @@ Using this approach different environments are considered at deployment time.
 
 ## Considerations 
 ###Pros
-* Build and deployment are separated. You can easily deploy existing releases to additional environments.
+* Build and deployment are separated. You can easily deploy existing releases to additional environments without requiring changes to the code and a rebuild.
 * You can use [Release Management](http://aka.ms/rmhelp).
 
 ###Cons
