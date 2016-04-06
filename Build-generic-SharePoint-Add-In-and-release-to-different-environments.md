@@ -18,4 +18,5 @@ Using this approach different environments are considered at deployment time.
 
 ### Release definition
 * Use [SharePoint Add-In Patching Task](https://github.com/iozag/sharepoint-build-tasks/blob/master/Tasks/SharePointAddInPatching) to set URL and Client ID of the environment.
+* Use a tokenizer task, like the one from the [Release Management Utility Task Extension](https://marketplace.visualstudio.com/items?itemName=ms-devlabs.utilitytasks), to update the `SetParameters.xml` file of the WebDeploy Package.
 * Use deployment tasks to deploy.
