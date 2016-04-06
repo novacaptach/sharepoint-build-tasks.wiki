@@ -6,7 +6,7 @@ Using this approach different environments are considered at deployment time.
 * You can use [Release Management](http://aka.ms/rmhelp).
 
 ###Cons
-* You could not use existing tooling in Visual Studio (Publishing profiles, web.config transformations, etc)
+* You cannot use existing tooling in Visual Studio (Publishing profiles, web.config transformations, etc)
 
 ## Setup
 ### Build definition
