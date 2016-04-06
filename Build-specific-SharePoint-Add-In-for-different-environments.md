@@ -6,7 +6,7 @@ Using this approach different environments are considered at build time.
 
 ###Cons
 * All environments need to be know during build time. Adding additional environments requires a new build.
-* Could not make use of [Release Management](http://aka.ms/rmhelp).
+* Cannot use [Release Management](http://aka.ms/rmhelp) for deployment.
 
 ## Setup
 ### Add a new build definition
